@@ -1,0 +1,6 @@
+{
+  "name": "CreatorFlow",
+  "description": "CreatorFlow is a pocket CRM + content planner + AI assistant for creators and agencies to manage content, leads, and outreach campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
